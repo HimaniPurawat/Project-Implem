@@ -1,0 +1,4 @@
+pip install prophet
+pip install plotly
+pip install streamlit pandas statsmodels prophet scikit-learn
+pip install neuralprophet
